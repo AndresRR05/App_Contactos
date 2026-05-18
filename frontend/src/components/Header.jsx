@@ -1,6 +1,7 @@
-import { SquareCheckBig } from 'lucide-react'
+import { CircleUserRound  } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useEffect, useState } from 'react'
+
 
 const Header = () => {
   const [logged, setLogged] = useState(typeof window !== 'undefined' && !!localStorage.getItem('token'))
@@ -23,7 +24,7 @@ const Header = () => {
     <header className="w-full bg-slate-900 text-slate-100 shadow-md">
       <div className="container mx-auto px-6 py-4 flex items-center justify-between">
         <div className="flex items-center gap-4">
-          <div className="p-2 bg-amber-500 rounded-md"><SquareCheckBig size={28} strokeWidth={1.75} className="text-slate-900"/></div>
+          <div className="p-2 bg-amber-500 rounded-md"><CircleUserRound  size={28} strokeWidth={1.75} className="text-slate-900"/></div>
           <h1 className="text-2xl font-semibold">App de Contactos</h1>
         </div>
 
