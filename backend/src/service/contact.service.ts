@@ -1,4 +1,3 @@
-import sql from '../utils/db.config';
 import { ContactDTO, Contact, ContactUpdateDTO } from '../types/contact.types';
 import contactRepository from '../repositories/contact.repository';
 

@@ -50,7 +50,7 @@ export default function ContactsList(){
                 </div>
               </div>
               <div className="flex gap-2">
-                <a className="bg-green-600 hover:bg-green-500 text-white px-3 py-1 rounded" href={`https://wa.me/${c.phone}`} target="_blank">WhatsApp</a>
+                <a className="bg-green-600 hover:bg-green-500 text-white px-3 py-1 rounded" href={`https://wa.me/${c.phone.replace(/\D/g, '')}`} rel="noreferrer" target="_blank">WhatsApp</a>
                 <button onClick={async ()=>{ window.dispatchEvent(new CustomEvent('editContact', { detail: c })) }} className="bg-amber-500 hover:bg-amber-400 text-slate-900 px-3 py-1 rounded">Editar</button>
                 <button onClick={async ()=>{ if(confirm('Eliminar contacto?')){ await api.deleteContact(c.id); setContacts(contacts.filter(x=>x.id!==c.id)) } }} className="bg-rose-600 hover:bg-rose-500 text-white px-3 py-1 rounded">Eliminar</button>
               </div>
