@@ -1,0 +1,85 @@
+# =========================
+# Sistemas Operativos
+# =========================
+Thumbs.db
+Desktop.ini
+.DS_Store
+*~
+.fuse_hidden*
+
+# =========================
+# Variables de entorno y Editores
+# =========================
+.env
+.vscode/
+.idea/
+
+# =========================
+# Python y Django
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.virtualenv/
+db.sqlite3
+*.log
+
+# =========================
+# Node.js
+# =========================
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# =========================
+# Java
+# =========================
+*.class
+*.log
+*.jar
+*.war
+target/
+build/
+
+# =========================
+# Docker
+# =========================
+.docker/
+
+# Dependencias (¡Súper pesado, nunca se sube!)
+node_modules/
+/jspm_packages/
+
+# Carpetas de producción / compilación (Build outputs)
+dist/
+build/
+out/
+
+# Archivos de registro y logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Variables de entorno y credenciales locales
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Configuración de editores y herramientas (Opcional pero recomendado)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Archivos del Sistema Operativo
+.DS_Store
+Thumbs.db
